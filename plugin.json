@@ -1,0 +1,80 @@
+{
+  "$schema": "https://winc.si/schema/plugin.schema.json",
+  "manifestVersion": 1,
+  "type": "declarative",
+  "id": "local.agent",
+  "name": "快速启动agent",
+  "description": "一键启动 AI 编程 Agent：Claude Code、Codex、pi。",
+  "version": "0.5.2",
+  "winc": ">=0.3.0",
+  "permissions": [
+    { "kind": "process", "command": "claude" },
+    { "kind": "process", "command": "claude.cmd" },
+    { "kind": "process", "command": "codex" },
+    { "kind": "process", "command": "codex.cmd" },
+    { "kind": "process", "command": "pi" },
+    { "kind": "process", "command": "pi.cmd" }
+  ],
+  "contributes": {
+    "settings": [
+      {
+        "key": "agent",
+        "title": "Agent",
+        "description": "点击按钮时在终端中启动的 Agent，切换后状态栏按钮随之变化。",
+        "type": "choice",
+        "options": ["claude", "codex", "pi"],
+        "optionLabels": ["Claude Code", "Codex", "pi"],
+        "default": "claude"
+      }
+    ],
+    "commands": [
+      {
+        "id": "agent",
+        "title": "快速启动agent：Claude Code",
+        "in": "terminal",
+        "command": { "windows": "claude.cmd", "default": "claude" },
+        "when": { "settings": { "agent": "claude" } }
+      },
+      {
+        "id": "agent",
+        "title": "快速启动agent：Codex",
+        "in": "terminal",
+        "command": { "windows": "codex.cmd", "default": "codex" },
+        "when": { "settings": { "agent": "codex" } }
+      },
+      {
+        "id": "agent",
+        "title": "快速启动agent：pi",
+        "in": "terminal",
+        "command": { "windows": "pi.cmd", "default": "pi" },
+        "when": { "settings": { "agent": "pi" } }
+      }
+    ],
+    "keybindings": [
+      { "key": "ctrl+alt+a", "command": "agent" }
+    ],
+    "buttons": [
+      {
+        "command": "agent",
+        "where": "statusBar",
+        "title": "快速启动 Claude Code",
+        "icon": "icons/claude.svg",
+        "when": { "settings": { "agent": "claude" } }
+      },
+      {
+        "command": "agent",
+        "where": "statusBar",
+        "title": "快速启动 Codex",
+        "icon": "icons/codex.svg",
+        "when": { "settings": { "agent": "codex" } }
+      },
+      {
+        "command": "agent",
+        "where": "statusBar",
+        "title": "快速启动 pi",
+        "icon": "icons/pi.svg",
+        "when": { "settings": { "agent": "pi" } }
+      }
+    ]
+  }
+}
