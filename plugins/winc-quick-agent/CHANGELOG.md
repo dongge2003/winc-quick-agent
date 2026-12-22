@@ -1,10 +1,13 @@
 # Changelog
 
+## 0.6.1
+
+- 统一命名为 `winc-quick-agent`：仓库名、插件目录 `plugins/winc-quick-agent/`、插件标识 `dongge2003.winc-quick-agent`。
+
 ## 0.6.0
 
 - 按 Winc Registry 规范调整仓库结构到 `plugins/quick-agent/`，补充 MIT 许可证和清单 `license` 字段。
 - 插件标识改为 `dongge2003.quick-agent`。
-- 新增 `license` 字段。
 
 ## 0.5.2
 

@@ -23,7 +23,7 @@ Winc 插件：在内置终端中一键启动 AI 编程 Agent，支持 Claude Cod
 ## 安装
 
 - Winc Registry（收录后）：「设置 › 插件 › 浏览」搜索「快速启动agent」。
-- 手动安装：「设置 › 插件 › 添加插件」，选择 Git 地址 `https://github.com/dongge2003/winc-plugin-quick-agent`，或选择本目录（`plugins/quick-agent`）。
+- 手动安装：「设置 › 插件 › 添加插件」，选择 Git 地址 `https://github.com/dongge2003/winc-quick-agent`，或选择本目录（`plugins/winc-quick-agent`）。
 - 安装后按提示确认启动上述程序的权限。
 
 ## 切换 Agent

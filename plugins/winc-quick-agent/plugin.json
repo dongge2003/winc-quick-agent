@@ -2,10 +2,10 @@
   "$schema": "https://winc.si/schema/plugin.schema.json",
   "manifestVersion": 1,
   "type": "declarative",
-  "id": "dongge2003.quick-agent",
+  "id": "dongge2003.winc-quick-agent",
   "name": "快速启动agent",
   "description": "一键启动 AI 编程 Agent：Claude Code、Codex、pi。",
-  "version": "0.6.0",
+  "version": "0.6.1",
   "winc": ">=0.3.0",
   "license": "MIT",
   "permissions": [
