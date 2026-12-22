@@ -1,29 +1,22 @@
-# 快速启动agent
+# winc-plugin-quick-agent
 
-在 Winc 内置终端中一键启动 AI 编程 Agent，支持 Claude Code、Codex 和 pi。
+Winc 插件 **快速启动agent**：一键在内置终端启动 AI 编程 Agent（Claude Code / Codex / pi）。
+
+## 仓库结构
+
+- `plugins/quick-agent/`：插件目录
+  - `plugin.json`：插件清单（id `dongge2003.quick-agent`）
+  - `README.md`：插件功能、依赖与用法
+  - `LICENSE`：MIT 许可证
+  - `CHANGELOG.md`：更新记录
+  - `icons/`：按钮图标（claude、codex、pi）
 
 ## 安装
 
-1. 打开 Winc，进入「设置 › 插件」。
-2. 点击「添加插件」，选择「文件夹」，选中本目录（包含 `plugin.json` 的目录）。
-3. 按提示确认插件权限（启动 `claude`）。
+在 Winc 中进入「设置 › 插件 › 添加插件」，选择 Git 地址 `https://github.com/dongge2003/winc-plugin-quick-agent`，或选择 `plugins/quick-agent` 目录。
 
-## 使用
+收录到 Winc Registry 后，也可在「设置 › 插件 › 浏览」中搜索安装。
 
-- 打开任意文件后，状态栏右侧（内置状态栏图标左侧）会出现当前 Agent 的图标按钮（默认 Claude Code）；悬停显示名称，点击后在内置终端中启动它。状态栏被关闭时不显示。
-- 快捷键 **`Ctrl+Alt+A`**：按当前 `Agent` 设置启动对应 Agent（只有一个快捷键，不需要为每个 Agent 分别设置）。
-- 工作目录：当前项目根目录；没有打开项目时为当前文件所在目录。
-- 也可以在命令面板中运行「快速启动agent：<当前 Agent>」。
-- 如果终端模块被关闭，命令会改为在后台运行（此时没有交互界面）。
-- 按钮带 `icon` 时 Winc 只绘制图标（插件目录内的 SVG 会按主题色着色），文字作为悬停提示。
+## 许可证
 
-## 在插件页面切换 Agent
-
-插件声明了设置项 `Agent`（可选 Claude Code / Codex / pi），可以在 Winc 里直接修改：
-
-1. 进入「设置 › 插件」，在「已安装」中打开本插件，切到「插件设置」；或在命令面板运行「快速启动agent：打开插件设置」。
-2. 修改「Agent」并保存，状态栏按钮和可用命令会随设置切换。
-
-## 增加其他 Agent
-
-在 `plugin.json` 中仿照现有的 `claude` / `codex` / `pi` 条目增加命令和按钮，并把程序名加入 `permissions`；Windows 上的 npm CLI 需要写 `.cmd` 形式（如 `pi.cmd`），其他系统写不带扩展名的程序名。图标放在 `icons/` 下，使用 16×16 viewBox 的单色 SVG（按不透明度蒙版着色）。
+MIT，见 `LICENSE`。
